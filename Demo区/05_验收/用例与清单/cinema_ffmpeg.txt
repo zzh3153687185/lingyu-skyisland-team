@@ -1,0 +1,5 @@
+﻿frames=632
+w=2560
+h=1600
+framedir=C:\Users\97216\Desktop\工作相关\工作文件\修仙项目\秋招Demo\05_验收\cinema_frames
+out=C:\Users\97216\Desktop\工作相关\工作文件\修仙项目\秋招Demo\05_验收\Demo游玩体验_20260723_213813.mp4
