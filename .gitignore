@@ -19,6 +19,9 @@ Demo区/05_验收/影院关键镜头/
 # 构建产物与临时文件
 **/bin/
 **/obj/
+# Cloud Agent Python 工具链虚拟环境
+.venv/
+__pycache__/
 ~$*
 *.tmp
 *.log
