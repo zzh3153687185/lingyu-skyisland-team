@@ -1,0 +1,7 @@
+# 灵域天空岛 团队协调仓 —— 策划文档生成工具链依赖
+# Doc-generation toolchain used by the repo's Python scripts
+# (正式版/01_策划/99_策划日志与历史稿/**.py):
+#   - python-docx: 生成/读取 Word 策划案
+#   - matplotlib:  绘制核心玩法循环图等示意图（需 CJK 字体）
+python-docx==1.1.2
+matplotlib==3.9.2
