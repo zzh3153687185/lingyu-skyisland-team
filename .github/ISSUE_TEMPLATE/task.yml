@@ -1,0 +1,25 @@
+name: 开发任务
+description: 正式任务；填写依据、范围、验收和依赖后评估 Ready
+title: "TASK: "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: 任务正文
+      description: 参照团队/正式开发/templates/TASK_TEMPLATE.md，所有章节均需填写，不适用请说明。
+      value: |
+        ## 类型
+        GAME / INFRA / TOOL / QA / DOC / RESEARCH
+        ## 目标与背景
+        ## 依据与输入
+        文件、章节、批准记录；非玩法任务注明不涉及玩法
+        ## 目标仓、负责人、Reviewer、验收人
+        ## 允许修改
+        ## 禁止修改
+        ## 预期输出
+        ## 验收标准与验证方法
+        ## 依赖、风险与停止条件
+        ## 初始状态
+        Backlog；Ready 须经检查确认
+    validations:
+      required: true

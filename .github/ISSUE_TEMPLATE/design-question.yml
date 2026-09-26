@@ -1,0 +1,18 @@
+name: 策划问题 DQ
+description: 缺规则或歧义，禁止在代码里猜
+title: "DQ: "
+labels: ["design-question"]
+body:
+  - type: textarea
+    id: body
+    attributes:
+      label: 按 DQ 模板填写
+      value: |
+        关联的 Issue 链接：
+        ## 正式依据
+        ## 歧义
+        ## 阻塞原因
+        ## 候选口径（2～3）
+        ## 主策结论（等待）
+    validations:
+      required: true

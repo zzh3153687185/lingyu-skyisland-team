@@ -1,0 +1,19 @@
+name: 缺陷
+description: 可复现的 BUG
+title: "BUG: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: body
+    attributes:
+      label: 按 BUG 模板填写
+      value: |
+        ## 版本（commit）
+        ## 环境
+        ## 步骤
+        ## 预期
+        ## 实际
+        ## 频率
+        ## 环境检查与构建日志
+    validations:
+      required: true
